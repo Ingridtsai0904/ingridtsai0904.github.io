@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <title>我的 GitHub 個人頁面</title>
+  <style>
+    body {
+      font-family: "Microsoft JhengHei", sans-serif;
+      background-color: #f9f9f9;
+      text-align: center;
+      padding: 50px;
+    }
+    h1 {
+      color: #2b7;
+    }
+    p {
+      color: #555;
+      line-height: 1.6;
+    }
+    button {
+      background-color: #2b7;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    #message {
+      margin-top: 20px;
+      font-weight: bold;
+      color: #2b7;
+    }
+  </style>
+</head>
+<body>
+  <h1>Hi,It's Ingrid.</h1>
+  <p>這是我的 GitHub 個人頁面，使用 HTML、CSS、jQuery 建立。</p>
+  
+  <button id="btn">Click me!!</button>
+  <p id="message"></p>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script>
+    $("#btn").click(function() {
+      $("#message").hide().text("🎉 jQuery 成功運作！🎉").fadeIn(500);
+    });
+  </script>
+</body>
+</html>
